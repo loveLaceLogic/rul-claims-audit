@@ -1,0 +1,10 @@
+{
+  "candidate": "C4",
+  "claims": {
+    "shared_engines": 0,
+    "test_rmse": 13.3,
+    "late_predictions": 10,
+    "engines_alerted": 100,
+    "high_priority_engines": 17
+  }
+}

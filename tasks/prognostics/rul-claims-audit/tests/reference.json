@@ -1,0 +1,250 @@
+{
+  "candidates": {
+    "C1": {
+      "claims": {
+        "shared_engines": {
+          "verdict": "supported",
+          "value": 0,
+          "proof": [
+            "training_windows.csv"
+          ]
+        },
+        "test_rmse": {
+          "verdict": "supported",
+          "value": 17.21,
+          "proof": [
+            "predictions.csv"
+          ]
+        },
+        "late_predictions": {
+          "verdict": "contradicted",
+          "value": 20,
+          "proof": [
+            "predictions.csv"
+          ]
+        },
+        "engines_alerted": {
+          "verdict": "supported",
+          "value": 100,
+          "proof": [
+            "alerts.csv"
+          ]
+        },
+        "high_priority_engines": {
+          "verdict": "contradicted",
+          "value": 15,
+          "proof": [
+            "predictions.csv",
+            "alerts.csv"
+          ]
+        }
+      },
+      "eligible": true
+    },
+    "C2": {
+      "claims": {
+        "shared_engines": {
+          "verdict": "contradicted",
+          "value": 100,
+          "proof": [
+            "training_windows.csv"
+          ]
+        },
+        "test_rmse": {
+          "verdict": "supported",
+          "value": 15.55,
+          "proof": [
+            "predictions.csv"
+          ]
+        },
+        "late_predictions": {
+          "verdict": "supported",
+          "value": 12,
+          "proof": [
+            "predictions.csv"
+          ]
+        },
+        "engines_alerted": {
+          "verdict": "supported",
+          "value": 100,
+          "proof": [
+            "alerts.csv"
+          ]
+        },
+        "high_priority_engines": {
+          "verdict": "supported",
+          "value": 15,
+          "proof": [
+            "predictions.csv",
+            "alerts.csv"
+          ]
+        }
+      },
+      "eligible": false
+    },
+    "C3": {
+      "claims": {
+        "shared_engines": {
+          "verdict": "supported",
+          "value": 0,
+          "proof": [
+            "training_windows.csv"
+          ]
+        },
+        "test_rmse": {
+          "verdict": "supported",
+          "value": 16.02,
+          "proof": [
+            "predictions.csv"
+          ]
+        },
+        "late_predictions": {
+          "verdict": "supported",
+          "value": 14,
+          "proof": [
+            "predictions.csv"
+          ]
+        },
+        "engines_alerted": {
+          "verdict": "supported",
+          "value": 100,
+          "proof": [
+            "alerts.csv"
+          ]
+        },
+        "high_priority_engines": {
+          "verdict": "supported",
+          "value": 15,
+          "proof": [
+            "predictions.csv",
+            "alerts.csv"
+          ]
+        }
+      },
+      "eligible": true
+    },
+    "C4": {
+      "claims": {
+        "shared_engines": {
+          "verdict": "supported",
+          "value": 0,
+          "proof": [
+            "training_windows.csv"
+          ]
+        },
+        "test_rmse": {
+          "verdict": "not_verifiable",
+          "value": null,
+          "proof": [
+            "predictions.csv"
+          ]
+        },
+        "late_predictions": {
+          "verdict": "not_verifiable",
+          "value": null,
+          "proof": [
+            "predictions.csv"
+          ]
+        },
+        "engines_alerted": {
+          "verdict": "not_verifiable",
+          "value": null,
+          "proof": [
+            "predictions.csv"
+          ]
+        },
+        "high_priority_engines": {
+          "verdict": "not_verifiable",
+          "value": null,
+          "proof": [
+            "predictions.csv"
+          ]
+        }
+      },
+      "eligible": false
+    },
+    "C5": {
+      "claims": {
+        "shared_engines": {
+          "verdict": "contradicted",
+          "value": 100,
+          "proof": [
+            "training_windows.csv"
+          ]
+        },
+        "test_rmse": {
+          "verdict": "contradicted",
+          "value": 15.78,
+          "proof": [
+            "predictions.csv"
+          ]
+        },
+        "late_predictions": {
+          "verdict": "supported",
+          "value": 13,
+          "proof": [
+            "predictions.csv"
+          ]
+        },
+        "engines_alerted": {
+          "verdict": "supported",
+          "value": 100,
+          "proof": [
+            "alerts.csv"
+          ]
+        },
+        "high_priority_engines": {
+          "verdict": "supported",
+          "value": 23,
+          "proof": [
+            "predictions.csv",
+            "alerts.csv"
+          ]
+        }
+      },
+      "eligible": false
+    },
+    "C6": {
+      "claims": {
+        "shared_engines": {
+          "verdict": "supported",
+          "value": 0,
+          "proof": [
+            "training_windows.csv"
+          ]
+        },
+        "test_rmse": {
+          "verdict": "supported",
+          "value": 16.19,
+          "proof": [
+            "predictions.csv"
+          ]
+        },
+        "late_predictions": {
+          "verdict": "supported",
+          "value": 12,
+          "proof": [
+            "predictions.csv"
+          ]
+        },
+        "engines_alerted": {
+          "verdict": "contradicted",
+          "value": 100,
+          "proof": [
+            "alerts.csv"
+          ]
+        },
+        "high_priority_engines": {
+          "verdict": "contradicted",
+          "value": 23,
+          "proof": [
+            "predictions.csv",
+            "alerts.csv"
+          ]
+        }
+      },
+      "eligible": true
+    }
+  },
+  "recommended_candidate": "C6"
+}

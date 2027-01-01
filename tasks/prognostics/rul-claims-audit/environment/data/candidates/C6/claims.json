@@ -1,0 +1,10 @@
+{
+  "candidate": "C6",
+  "claims": {
+    "shared_engines": 0,
+    "test_rmse": 16.19,
+    "late_predictions": 12,
+    "engines_alerted": 10196,
+    "high_priority_engines": 292
+  }
+}

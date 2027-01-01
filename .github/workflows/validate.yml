@@ -1,0 +1,43 @@
+# Runs AssetOpsBench's own task validator: static checks, the reference solution
+# three times and an empty answer once. No model is used and no secret is needed.
+name: Validate task
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          path: task-repo
+          persist-credentials: false
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          repository: ibm-foundation/AssetOpsBench
+          ref: 7edfb0dafb33526c6b6c2531e4c419abb7dd32e8
+          path: aob
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: Verifier controls
+        run: python3 task-repo/tools/run_controls.py
+      - name: Install pinned Harbor
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install -r aob/runtime/requirements-host.txt PyYAML==6.0.2
+      - name: AssetOpsBench validator
+        run: |
+          .venv/bin/python aob/scripts/scenario_review/validate.py \
+            task-repo/tasks/prognostics/rul-claims-audit --source-root task-repo \
+            --proposal 753 --execute --jobs-dir "$RUNNER_TEMP/jobs" --summary result.json
+      - name: Show the result
+        if: always()
+        run: |
+          cat result.json || true
+          tail -n 40 "$RUNNER_TEMP"/jobs/*.log || true

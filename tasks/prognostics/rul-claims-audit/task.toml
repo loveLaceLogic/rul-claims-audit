@@ -1,0 +1,28 @@
+schema_version = "1.4"
+artifacts = ["/app/output"]
+
+[metadata]
+access = "public"
+approval_issue = 753
+owner = "loveLaceLogic"
+task_family = "Prognostics and degradation"
+asset_classes = ["turbofan engine"]
+capabilities = ["evidence-verification", "record-selection", "aggregation", "data-leakage-detection", "risk-based-model-selection"]
+data_provenance = "NASA CMAPSS Jet Engine Simulated Data, subset FD001: https://data.nasa.gov/docs/legacy/CMAPSSData.zip (public access; NASA states no license). Predictions from models in https://github.com/loveLaceLogic/aerospace-rul-prediction at commits dbe6c90 and 67740e1. Evidence packages assembled by tools/build_evidence.py; see README.md."
+
+[agent]
+timeout_sec = 1200
+
+[environment]
+cpus = 2
+memory_mb = 4096
+build_timeout_sec = 600
+
+[verifier]
+environment_mode = "separate"
+timeout_sec = 120
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 1
+memory_mb = 1024
